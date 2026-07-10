@@ -1,12 +1,12 @@
-main{ 
-    align-items: center;
+main{  
     justify-content: space-around;
     text-align: center;
     padding: 50px 150px;
     background-color: rgb(11, 11, 14); 
     display: flex;
     flex-direction: column;
-    gap: 100px;
+    gap: 150px;
+    color: white;
 }
 
 .desc{
@@ -18,7 +18,6 @@ main{
 
 .desc-heading{
     grid-column: span 1;  
-    color: white;
     font-size: 35px;
     text-align: left;
 }
@@ -27,7 +26,6 @@ main{
     text-align: left;
     grid-column: span 1;  
     font-size: 15px;
-    color: white; 
     line-height: 1.5;
 }
 
@@ -39,7 +37,6 @@ main{
 
 .high-heading{
     grid-column: span 1;
-    color: white;
     font-size: 35px;
     text-align: left;
 }
@@ -49,7 +46,7 @@ main{
     display: grid;
     grid-template-columns: 1fr 1fr;
     grid-auto-rows: 100px; 
-    column-gap: 50px; 
+    column-gap: 50px;  
 }
 
 .hc-1,.hc-2,.hc-3,.hc-4,.hc-5,.hc-6,.hc-7,.hc-8{ 
@@ -63,7 +60,6 @@ main{
     padding: 0 0 20px 0;
     font-size: 16px;
     box-sizing: border-box;
-    color: white;
     line-height: 1.5;
 }
 
@@ -78,9 +74,86 @@ main{
     text-align: center;
     box-sizing: border-box;
 }
+
 .hc-9 p:first-child{
     padding: 0 0 2px 0; 
 }
+
 .hc-9 ion-icon{
     font-size: 16px;    
+}
+
+.information{
+    display: grid;
+    gap: 150px;
+    grid-template-columns: 1fr 2fr;
+}
+
+.info-heading{
+    
+    font-size: 35px;
+    grid-column: span 1;
+    text-align: left;
+}
+
+.info-content{
+    grid-column: span 1;
+    display: grid;
+    column-gap: 50px;
+    grid-template-columns: 1fr 1fr; 
+}
+
+.info-car{ 
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    grid-column: span 1; 
+}
+
+.ic-1{
+    font-size: 20px;
+    padding: 0 0 30px 0;
+}
+
+.ic-2,.ic-3,.ic-4,.ic-5{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 16px;
+    text-align: left; 
+    border-bottom: 1px solid grey;
+    margin: 0;
+    padding: 0;
+}
+
+.ic-2 span,.ic-3 span,.ic-4 span,.ic-5 span{
+    color: rgb(177, 177, 178)
+}
+
+.info-price{
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    grid-column: span 1; 
+}
+
+.ip-1{
+    font-size: 20px;
+    padding: 0 0 30px 0;
+}
+
+.ip-2,.ip-3,.ip-4,.ip-5,.ip-6,.ip-7{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 16px;
+    text-align: left; 
+    border-bottom: 1px solid grey;
+    font-size: 14px;
+}
+
+.ip-2 span,.ip-3 span,.ip-4 span,.ip-5 span,.ip-6 span,.ip-7 span{
+    color: rgb(177, 177, 178)
 }

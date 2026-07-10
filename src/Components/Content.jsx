@@ -25,6 +25,60 @@ function Content(){
                     </div>
                 </div>
             </div>
+
+            <div className="information">
+                <div className="info-heading">INFORMATION</div>
+                <div className="info-content">
+                    <div className="info-car">
+                        <div className="ic-1">CAR DATA</div>
+                        <div className="ic-2">
+                            <span>Location</span>
+                            <p>Copenhagen</p>
+                        </div>
+                        <div className="ic-3">
+                            <span>Kilometer</span>
+                            <p>3200</p>
+                        </div>
+                        <div className="ic-4">
+                            <span>Year</span>
+                            <p>2024</p>
+                        </div>
+                        <div className="ic-5">
+                            <span>1st registration date</span>
+                            <p>07.02.2024</p>
+                        </div> 
+                    </div>
+                    <div className="info-price">
+                        <div className="ip-1">PRICES</div>
+                        <div className="ip-2">
+                            <span>Lease type</span>
+                            <p>Flex leasing</p>
+                        </div>
+                        <div className="ip-3">
+                            <span>Benefit per month</span>
+                            <p>48,144 kr.</p>
+                        </div>
+                        <div className="ip-4">
+                            <span>FIrst-time performance</span>
+                            <p>446,052 kr.</p>
+                        </div>
+                        <div className="ip-5">
+                            <span>Residual value (excl. VAT & tax)</span>
+                            <p>DKK 1,734,400</p>
+                        </div>
+                        <div className="ip-6">
+                            <span>Maturity</span>
+                            <p>12 months</p>
+                        </div>
+                        <div className="ip-7">
+                            <span>Total price over the term</span>
+                            <p>DKK 1,023,780</p>
+                        </div> 
+                    </div>
+                </div>
+            </div>
+
+
              
         </main>
         
