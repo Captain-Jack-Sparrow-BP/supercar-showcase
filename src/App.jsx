@@ -8,10 +8,10 @@ import './Components/Content.css'
 
 function App() {
   return (
-    <>
-      <Navbar></Navbar>
+    <> 
+      {/* <Navbar></Navbar> 
 
-      <Hero></Hero>
+      <Hero></Hero>*/}
 
       <Content></Content>
     </>

@@ -1,0 +1,27 @@
+main{ 
+    align-items: center;
+    justify-content: space-around;
+    text-align: center;
+    padding: 50px 200px;
+    background-color: rgb(11, 11, 14); 
+}
+
+.desc{
+    grid-template-columns: 1fr 2fr;
+    display: grid;
+    gap: 200px;
+}
+
+.desc-heading{
+    grid-column: span 1;  
+    color: white;
+    font-size: 30px;
+    text-align: left;
+}
+
+.desc-content{
+    text-align: left;
+    grid-column: span 1;  
+    font-size: 14px;
+    color: white; 
+}
