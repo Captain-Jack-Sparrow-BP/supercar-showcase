@@ -2,26 +2,85 @@ main{
     align-items: center;
     justify-content: space-around;
     text-align: center;
-    padding: 50px 200px;
+    padding: 50px 150px;
     background-color: rgb(11, 11, 14); 
+    display: flex;
+    flex-direction: column;
+    gap: 100px;
 }
 
 .desc{
     grid-template-columns: 1fr 2fr;
     display: grid;
-    gap: 200px;
+    gap: 150px;
+    background-color: darksalmon;
 }
 
 .desc-heading{
     grid-column: span 1;  
     color: white;
-    font-size: 30px;
+    font-size: 35px;
     text-align: left;
 }
 
 .desc-content{
     text-align: left;
     grid-column: span 1;  
-    font-size: 14px;
+    font-size: 15px;
     color: white; 
+    line-height: 1.5;
+}
+
+.highlights{
+    grid-template-columns: 1fr 2fr;
+    display: grid;
+    gap: 150px; 
+}
+
+.high-heading{
+    grid-column: span 1;
+    color: white;
+    font-size: 35px;
+    text-align: left;
+}
+
+.high-content{
+    grid-column: span 1;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-auto-rows: 100px; 
+    column-gap: 50px; 
+}
+
+.hc-1,.hc-2,.hc-3,.hc-4,.hc-5,.hc-6,.hc-7,.hc-8{ 
+    border-bottom: 1px solid grey;
+    grid-column: span 1;
+    grid-row: span 1;
+    text-align: left;
+    align-items: flex-end;
+    display: flex;
+    flex-direction: row;
+    padding: 0 0 20px 0;
+    font-size: 16px;
+    box-sizing: border-box;
+    color: white;
+    line-height: 1.5;
+}
+
+.hc-9{
+    color: yellow;
+    grid-column: span 1;
+    grid-row: span 1; 
+    display: flex;
+    flex-direction: row;
+    align-items: flex-end;
+    gap: 10px;
+    text-align: center;
+    box-sizing: border-box;
+}
+.hc-9 p:first-child{
+    padding: 0 0 2px 0; 
+}
+.hc-9 ion-icon{
+    font-size: 16px;    
 }
