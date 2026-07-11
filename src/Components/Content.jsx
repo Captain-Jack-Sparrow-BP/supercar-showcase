@@ -78,6 +78,24 @@ function Content(){
                 </div>
             </div>
 
+            <div className="highlights">
+                <div className="high-heading">COMPLETE EQUIPMENT LIST</div>
+                <div className="high-content">
+                    <div className="hc-1">Grigio Hati - Ad Personam</div>
+                    <div className="hc-2">Interior color: Nero Ade</div>
+                    <div className="hc-3">Stitching: Red</div>
+                    <div className="hc-4">Sportivo Alcantara-Unicolor</div>
+                    <div className="hc-5">Dark Chrome and Carbon Twill Package</div>
+                    <div className="hc-6">Ad Personam Request for Rocker Covers - Rosso Mars Shiny</div>
+                    <div className="hc-7">Tailpipes Matt Black</div>
+                    <div className="hc-8">Sports Seats</div>
+                    <div className="hc-9">
+                        <p>SHOW ALL HIGHLIGHTS</p>
+                        <p><ion-icon name="arrow-down-outline"></ion-icon></p>
+                    </div>
+                </div>
+            </div>
+
 
              
         </main>
