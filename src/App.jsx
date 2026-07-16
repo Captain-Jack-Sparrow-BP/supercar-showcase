@@ -5,15 +5,19 @@ import Hero from './Components/Hero.jsx'
 import './Components/Hero.css'
 import Content from './Components/Content.jsx'
 import './Components/Content.css'
+import Contact from './Components/Contact.jsx'
+import './Components/Contact.css'
 
 function App() {
   return (
     <> 
-      {/* <Navbar></Navbar> 
+     <Navbar></Navbar> 
 
-      <Hero></Hero>*/}
+      <Hero></Hero> 
 
       <Content></Content>
+
+      <Contact></Contact>
     </>
   )
 }

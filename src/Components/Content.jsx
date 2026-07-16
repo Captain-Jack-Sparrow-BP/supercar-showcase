@@ -97,6 +97,40 @@ function Content(){
             </div>
 
 
+            <div className="information">
+                <div className="info-heading">PERFORMANCE</div>
+                <div className="info-content">
+                    <div className="info-car"> 
+                        <div className="ic-2">
+                            <span>Horsepower</span>
+                            <p>631 hp</p>
+                        </div>
+                        <div className="ic-3">
+                            <span>Top Speed</span>
+                            <p>310 km/h</p>
+                        </div>
+                        <div className="ic-4">
+                            <span>Drive Wheel</span>
+                            <p>REAR-WHEEL DRIVE</p>
+                        </div>  
+                    </div>
+                    <div className="info-price"> 
+                        <div className="ip-2">
+                            <span>Acceleration from 0-100 km/h</span>
+                            <p>3.0 sec.</p>
+                        </div>
+                        <div className="ip-3">
+                            <span>Gearbox</span>
+                            <p>Automatic</p>
+                        </div>
+                        <div className="ip-4">
+                            <span>CO₂ emissions</span>
+                            <p>331 g/km</p>
+                        </div> 
+                    </div>
+                </div>
+            </div>
+
              
         </main>
         

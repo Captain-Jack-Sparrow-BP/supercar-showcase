@@ -12,8 +12,7 @@ main{
 .desc{
     grid-template-columns: 1fr 2fr;
     display: grid;
-    gap: 150px;
-    background-color: darksalmon;
+    gap: 150px; 
 }
 
 .desc-heading{
